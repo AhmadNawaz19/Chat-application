@@ -1,0 +1,53 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+   
+}
+.home{
+    height: 100%;
+    width: 100%;
+}
+input{
+    height: 45px;
+    border-radius: 50px;
+    margin-left: 10px;
+}
+.input{
+    margin-left: 35px;
+}
+.product{
+    margin-right: 10px;
+}
+.logo{
+    margin-left: 15px;
+}
+
+.forms{
+    height: 85%;
+    border: 1px solid;
+}
+.sign{
+    height: 400px;
+    width: 350px;
+    border-radius: 10px;
+}
+.signin{
+    margin-top: 40px;
+    margin-left: 27px;
+    width: 18vw;
+    text-align: center;
+}
+button{
+    width: 185px;
+    height: 50px;
+}
+
+.login{
+    height: 400px;
+    width: 350px;
+    border-radius: 10px;
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="stylesheet" href="content.css">
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" />
+    <title>Document</title>
+</head>
+<body class="bg-black">
+
+    <div class="navbar border-bottom d-flex justify-space-between bg-black text-white">
+        <div class="logo">
+            <h1>Logo</h1>
+        </div>
+
+        <div class="input w-50 p-2">
+            <input class="w-100  text-center" type="text" name="search" placeholder="Search">
+        </div>
+
+        <div class="product d-flex gap-3 nav-item">
+            <a class="nav-link" href="">AboutUs</a>
+            <a class="nav-link" href="/content">Content</a>
+            <a class="nav-link" href="">Account</a>
+            <a type="botton" class="border text-white text-decoration-none" href="/logout">LogOut</a>
+        </div>
+    </div>
+
+    <div class="profile">
+        
+        <form action="/profileUpoad" method="post" enctype="multipart/form-data">
+            <label  for="file-upload"><img src="/<%= user.profile %>" alt=""></label>
+            <input type="file"  id="file-upload" class="custom-file-input" name="img" />
+            <button class="btn border text-white" type="submit">Save</button>
+        </form>
+    </div>
+
+
+</body>
+</html>

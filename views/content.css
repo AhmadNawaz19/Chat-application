@@ -1,0 +1,38 @@
+
+.custom-file-input {
+    display: none; 
+  }
+  .profile {
+    height: 50px;
+    width: 100%;
+    background-color: #ebebeb;
+    
+  }
+  label{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+  .profilePicture{
+    height: 50px;
+    width: 50px;
+    border-radius: 10;
+    cursor: pointer;
+    border: 1px solid red;
+  }
+  img{
+    height: 50px;
+    width: 50px;
+    border-radius: 100px;
+  }
+  .name{
+    position: absolute;
+    font-size: 1.5vw;
+    margin-top: 15px;
+    margin-left: 5px;
+  }
+ .btn{
+  height: 20px;
+  width: 50px;
+ }

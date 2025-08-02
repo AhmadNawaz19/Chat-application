@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"  />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="content.css">
+    <title>Document</title>
+</head>
+<body>
+  
+
+    <div class="main">
+        
+
+        <div class="profile">
+        
+            <form action="/profileUpoad" method="post" enctype="multipart/form-data">
+                <div class="pictureAndName">
+                    <label  for="file-upload"><img src="/<%= user.profile %>" alt=""></label><span class="name"><%= user.username %></span>
+                    <input type="file"  id="file-upload" class="custom-file-input" name="img" />
+                </div>
+                <button class="btn" type="submit">Save</button>
+            </form>
+        </div>
+
+        <ul class="messege-container" id="messege-container">
+            <!-- <li class="messege-left">
+                <p class="messege">
+                    
+                </p>
+            </li>
+            <li class="messege-right">
+                <p class="messege">
+                    
+                </p>
+            </li>  -->
+            
+        </ul>
+    
+        <form action="" class="messege-form" id="messege-form">
+            <input type="text" name="messege" id="messege-input" class="messege-input">
+            <div class="v-divider"></div>
+            <button type="submit" class="send-button">Send
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </form>
+    </div>
+
+    
+    
+    <h3 class="clients-total" id="clients-total"></h3>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js" ></script>
+<script src="/socket.io/socket.io.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.30.1/moment.min.js" ></script>
+<script src="main.js"></script>
+
+</body>
+</html>
